@@ -1,0 +1,67 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*secret*
+*credentials*
+
+# Database volumes, dumps, and local data
+db/data/
+mysql-data/
+*.sql.gz
+*.dump
+*.bak
+*.sqlite
+*.db
+
+# Frontend dependencies and build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Backend binaries, test outputs, and coverage
+backend/bin/
+backend/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+vendor/
+
+# Logs, caches, and temporary files
+logs/
+*.log
+tmp/
+temp/
+.cache/
+
+# IDE, OS, and local environments
+.venv/
+venv/
+__pycache__/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Docker Compose overrides
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yaml
+docker-compose.override.yml
